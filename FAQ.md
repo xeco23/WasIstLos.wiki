@@ -1,5 +1,10 @@
-Frequently asked questions here
+## Why does the linked device show up as Mac on my phone?
+Because webkit is developed by Apple and it's used as backend for Safari. We are yet unable to trick WhatsApp server by setting a different user agent.
 
-***
+## Locale problems
 
-## Why?
+
+## Tray icon problems
+
+
+## Rendering problems
