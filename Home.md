@@ -5,6 +5,7 @@ Welcome to the whatsapp-for-linux wiki!
 # Summary
 - [Configuration](#Configuration)
 - [FAQ](#FAQ)
+- [Contributing](#Contributing)
 
 # Configuration
 Default config file can be located at `$HOME/.config/whatsapp-for-linux/settings.conf`. It is used to remember application preferences and advised not to modify manually unless you are certain.
@@ -21,3 +22,21 @@ There are some inconsistencies across DEs about this since it is a pretty old st
 
 ## Why does the application freeze, stutter, or not respond?
 This is probably an upstream issue on WebKit or WhatsApp web since the latter doesn't support the former very well. We are not planning to switch to a different web engine anytime soon. It's advised to set the Hardware Acceleration policy to `Never` if you experience those issues. See the related [issue](https://github.com/eneshecan/whatsapp-for-linux/issues/181).
+
+# Contributing
+We are really happy you're reading this, because we need volunteers to help this project.
+
+## Code
+
+You can contribute by opening issues, and resolving any issue, especially [good first issues](https://github.com/eneshecan/whatsapp-for-linux/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22),
+improving documentation etc.
+
+### Submitting changes
+
+Please send a [GitHub Pull Request to WhatsApp for Linux](https://github.com/eneshecan/whatsapp-for-linux/pull/new/master) with a clear list of what you've done.
+Read more about [Pull Requests](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request).
+
+## Donations
+Donations are accepted through [opencollective](https://opencollective.com/whatsapp-for-linux), [github sponsors](https://github.com/sponsors/eneshecan),
+[ko_fi](https://ko-fi.com/xeco19) and [paypal](https://www.paypal.com/paypalme/xeco19).
+Money collected via Open Collective is distributed to code contributors.
