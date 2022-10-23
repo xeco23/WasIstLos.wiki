@@ -31,6 +31,25 @@ We are really happy you're reading this, because we need volunteers to help this
 You can contribute by opening issues, and resolving any issue, especially [good first issues](https://github.com/eneshecan/whatsapp-for-linux/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22),
 improving documentation etc.
 
+### Translations
+Help us translate the project into your language.
+
+#### Adding your translation
+Copy `po/whatsapp-for-linux.pot` file to `po/<langcode>.po` and modify the related fields.
+
+#### Updating your translation
+Whenever the default translation file (`whatsapp-for-linux.pot`) is updated, run the following in `po` directory;
+```bash
+intltool-update --dist --gettext-package=whatsapp-for-linux --output-file=<langcode>.po <langcode>
+```
+
+#### Testing your translation
+Install the application to copy translation files into system folders and run;
+```
+LANG=<langcode.encoding> ./whatsapp-for-linux
+```
+If your system language is set to the desired one, you don't need to set the environment variable.
+
 ### Submitting changes
 
 Please send a [GitHub Pull Request to WhatsApp for Linux](https://github.com/eneshecan/whatsapp-for-linux/pull/new/master) with a clear list of what you've done.
