@@ -35,7 +35,8 @@ improving documentation, adding translations in your language etc.
 Help us translate the project into your language.
 
 #### Adding your translation
-Copy `po/whatsapp-for-linux.pot` file to `po/<langcode>.po` and modify the related fields.
+* Add `<langcode>` to `po/LINGUAS`
+* Copy `po/whatsapp-for-linux.pot` file to `po/<langcode>.po` and modify the related fields.
 
 #### Updating your translation
 Whenever the default translation file (`whatsapp-for-linux.pot`) is updated, run the following in `po` directory;
