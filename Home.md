@@ -35,11 +35,12 @@ improving documentation, adding translations in your language etc.
 Help us translate the project into your language.
 
 #### Adding your translation
-* Add `<langcode>` to `po/LINGUAS`
+* Add `<langcode>` to `po/LINGUAS`.
 * Copy `po/whatsapp-for-linux.pot` file to `po/<langcode>.po` and modify the related fields.
+* Add related translations to `resource/desktop/com.github.eneshecan.WhatsAppForLinux.desktop.in` file as well.
 
 #### Updating your translation
-Whenever the default translation file (`whatsapp-for-linux.pot`) is updated, run the following in `po` directory;
+Whenever the default translation file (`whatsapp-for-linux.pot`) is updated, run the following in `po` directory and translate newly added `msgid`s.
 ```bash
 intltool-update --dist --gettext-package=whatsapp-for-linux --output-file=<langcode>.po <langcode>
 ```
