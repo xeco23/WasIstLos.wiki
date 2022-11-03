@@ -10,7 +10,7 @@ Welcome to the WhatsApp for Linux wiki!
 # Configuration
 Default config file can be located at `$HOME/.config/whatsapp-for-linux/settings.conf`. It is used to remember application preferences and advised not to modify manually unless you are certain. A key is not saved into the file unless you explicitly change it via the app and a default value in code is used for it instead.
 
-Here are the available options in the configuration file:
+Here are the available options in the config file:
 ```ini
 [web]
 allow-permissions=true
