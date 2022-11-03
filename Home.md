@@ -37,6 +37,9 @@ There are some inconsistencies across DEs about this since it is a pretty old st
 ## Why does the application freeze, stutter, or not respond?
 This is probably an upstream issue on WebKit or WhatsApp web since the latter doesn't support the former very well. We are not planning to switch to a different web engine anytime soon. It's advised to set the Hardware Acceleration policy to `Never` if you experience those issues. See the related [issue](https://github.com/eneshecan/whatsapp-for-linux/issues/181).
 
+## Why doesn't the application remember my settings?
+It probably crashes on exit since that is the time frame we save the config file. You can use `coredumpctl` and then `coredumpctl info PID` to get the dump to attach your issue report.
+
 # Contributing
 We are really happy you're reading this, because we need volunteers to help this project.
 
