@@ -8,7 +8,21 @@ Welcome to the WhatsApp for Linux wiki!
 - [Contributing](#Contributing)
 
 # Configuration
-Default config file can be located at `$HOME/.config/whatsapp-for-linux/settings.conf`. It is used to remember application preferences and advised not to modify manually unless you are certain.
+Default config file can be located at `$HOME/.config/whatsapp-for-linux/settings.conf`. It is used to remember application preferences and advised not to modify manually unless you are certain. A key is not saved into the file unless you explicitly change it via the app and a default value in code is used for it instead.
+
+Here are the available options in the configuration file:
+```ini
+[web]
+allow-permissions=true
+hw-accel=1
+ 
+[general]
+close-to-tray=false
+start-in-tray=false
+start-minimized=false
+header-bar=true
+zoom-level=1
+```
 
 # FAQ
 ## Why does the linked device show up as Safari (Mac OS) on my phone?
