@@ -49,7 +49,9 @@ You can contribute by opening issues, and resolving any issue, especially [good 
 improving documentation, adding translations in your language etc.
 
 ### Translations
-Help us translate the project into your language.
+Help us translate the project into your language by joining our translation project on [POEditor](https://poeditor.com/join/project/jMGkxVn3vN).
+
+Otherwise, you can follow the instructions below to make that happen manually.
 
 #### Adding your translation
 * Add `<langcode>` to `po/LINGUAS`.
