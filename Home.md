@@ -15,6 +15,7 @@ Here are the available options in the config file:
 [web]
 allow-permissions=true
 hw-accel=1
+min-font-size=0
  
 [general]
 close-to-tray=false
@@ -22,6 +23,10 @@ start-in-tray=false
 start-minimized=false
 header-bar=true
 zoom-level=1
+notification-sounds=true
+
+[appearance]
+prefer-dark-theme=true
 ```
 
 # FAQ
