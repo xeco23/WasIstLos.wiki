@@ -60,7 +60,7 @@ Otherwise, you can follow the instructions below to make that happen manually.
 
 #### Adding your translation
 * Add `<langcode>` to `po/LINGUAS`.
-* Copy `po/whatsapp-for-linux.pot` file to `po/<langcode>.po` and modify the related fields.
+* Copy `po/whatsapp-for-linux.pot` or `po/en.po` file to `po/<langcode>.po`, modify the related fields, and fill in your translations.
 * Add related translations to `resource/desktop/com.github.eneshecan.WhatsAppForLinux.desktop.in` file as well.
 
 #### Updating your translation
