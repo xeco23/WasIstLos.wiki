@@ -33,6 +33,9 @@ prefer-dark-theme=true
 ## Why does the linked device show up as Safari (Mac OS) on my phone?
 Because WebKit is developed by Apple and it's used as a backend for Safari. We are yet unable to trick WhatsApp server by setting a different user agent.
 
+## Why can't I paste images from clipboard?
+This is a know issue with webkit as mentioned [here](https://bugs.webkit.org/show_bug.cgi?id=218519). You can use a patched version of webkit to resolved this i.e. [webkit2gtk-imgpaste](https://aur.archlinux.org/packages/webkit2gtk-imgpaste) for Arch Linux
+
 ## Why does the application fails to start by giving some unsupported locale error?
 This is most probably due to a configuration error on your system which can be resolved by regenerating your locales. See the related [issue](https://github.com/eneshecan/whatsapp-for-linux/issues/154).
 
