@@ -8,9 +8,11 @@ Welcome to the WhatsApp for Linux wiki!
 - [Contributing](#Contributing)
 
 # Configuration
-Default config file can be located at `$HOME/.config/whatsapp-for-linux/settings.conf`. It is used to remember application preferences and advised **not** to modify manually unless you are certain. A key is not saved into the file unless you explicitly change it via the app and a default value in code is used for it instead.
 
-Here are the available options in the config file:
+## Settings
+Default settings config file can be located at `$HOME/.config/whatsapp-for-linux/settings.conf`. It is used to remember application preferences and advised **not** to modify manually unless you are certain. A key is not saved into the file unless you explicitly change it via the app and a default value in code is used for it instead.
+
+Here are the available options in the settings config file:
 ```ini
 [web]
 allow-permissions=true
@@ -29,7 +31,8 @@ notification-sounds=true
 prefer-dark-theme=true
 ```
 
-You can also inject a custom CSS for the WebView by adding your file as `$HOME/.config/whatsapp-for-linux/web.css`
+## Custom CSS
+It's possible to inject a custom CSS to the WebView by adding your file as `$HOME/.config/whatsapp-for-linux/web.css`
 
 # FAQ
 ## Why does the linked device show up as Safari (Mac OS) on my phone?
