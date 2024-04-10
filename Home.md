@@ -29,6 +29,8 @@ notification-sounds=true
 prefer-dark-theme=true
 ```
 
+You can also inject a custom CSS for the WebView by adding your file as `$HOME/.config/whatsapp-for-linux/web.css`
+
 # FAQ
 ## Why does the linked device show up as Safari (Mac OS) on my phone?
 Because WebKit is developed by Apple and it's used as a backend for Safari. We are yet unable to trick WhatsApp server by setting a different user agent.
