@@ -1,6 +1,6 @@
 Welcome to the WhatsApp for Linux wiki!
 
-[WhatsApp for Linux](https://github.com/eneshecan/whatsapp-for-linux) is an unofficial WhatsApp desktop application written in C++ with the help of gtkmm and WebKitGtk libraries. It has the abilities that WhatsApp Web client can do except for audio and image capture, and some regular desktop application features such as system tray icon.
+[WhatsApp for Linux](https://github.com/eneshecan/whatsapp-for-linux) is an unofficial WhatsApp desktop application written in C++ with the help of gtkmm and WebKitGtk libraries. It has the abilities that a WhatsApp Web client can do, and some regular desktop application features such as a system tray icon.
 
 # Summary
 - [Configuration](#Configuration)
@@ -10,7 +10,7 @@ Welcome to the WhatsApp for Linux wiki!
 # Configuration
 
 ## Settings
-Default settings config file can be located at `$HOME/.config/whatsapp-for-linux/settings.conf`. It is used to remember application preferences and advised **not** to modify manually unless you are certain. A key is not saved into the file unless you explicitly change it via the app and a default value in code is used for it instead.
+The default settings config file can be located at `$HOME/.config/whatsapp-for-linux/settings.conf`. It is used to remember application preferences and advised **not** to modify manually unless you are certain. A key is not saved into the file unless you explicitly change it via the app and a default value in code is used for it instead.
 
 Here are the available options in the settings config file:
 ```ini
@@ -36,12 +36,12 @@ It's possible to inject a custom CSS to the WebView by adding your file as `$HOM
 
 # FAQ
 ## Why does the linked device show up as Safari (Mac OS) on my phone?
-Because WebKit is developed by Apple and it's used as a backend for Safari. We are yet unable to trick WhatsApp server by setting a different user agent.
+WebKit is developed by Apple and it's used as a backend for Safari. We are yet unable to trick the WhatsApp server by setting a different user agent.
 
-## Why can't I paste images from clipboard?
-This is a know issue with webkit as mentioned [here](https://bugs.webkit.org/show_bug.cgi?id=218519). You can use a patched version of webkit to resolved this i.e. [webkit2gtk-imgpaste](https://aur.archlinux.org/packages/webkit2gtk-imgpaste) for Arch Linux. See our related [issue](https://github.com/eneshecan/whatsapp-for-linux/issues/79).
+## Why can't I paste images from the clipboard?
+This is a known issue with webkit as mentioned [here](https://bugs.webkit.org/show_bug.cgi?id=218519). You can use a patched version of webkit to resolve this i.e. [webkit2gtk-imgpaste](https://aur.archlinux.org/packages/webkit2gtk-imgpaste) for Arch Linux. See our related [issue](https://github.com/eneshecan/whatsapp-for-linux/issues/79).
 
-## Why does the application fails to start by giving some unsupported locale error?
+## Why does the application fail to start by giving some unsupported locale error?
 This is most probably due to a configuration error on your system which can be resolved by regenerating your locales. See the related [issue](https://github.com/eneshecan/whatsapp-for-linux/issues/154).
 
 ## Why does the tray icon not show up or just show three dots?
@@ -54,7 +54,7 @@ This is probably an upstream issue on WebKit or WhatsApp web since the latter do
 It probably crashes on exit since that is the time frame we save the config file. You can use `coredumpctl` and then `coredumpctl info <pid>` to get the dump to attach your issue report.
 
 # Contributing
-We are really happy you're reading this, because we need volunteers to help this project.
+We are really happy you're reading this because we need volunteers to help with this project.
 
 ## Code
 
