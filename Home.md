@@ -1,6 +1,6 @@
-Welcome to the WhatsApp for Linux wiki!
+Welcome to the WasIstLos wiki!
 
-[WhatsApp for Linux](https://github.com/eneshecan/whatsapp-for-linux) is an unofficial WhatsApp desktop application written in C++ with the help of gtkmm and WebKitGtk libraries. It has the abilities that a WhatsApp Web client can do, and some regular desktop application features such as a system tray icon.
+[WasIstLos](https://github.com/xeco23/WasIstLos) is an unofficial WhatsApp desktop application written in C++ with the help of gtkmm and WebKitGtk libraries. It has the abilities that a WhatsApp Web client can do, and some regular desktop application features such as a system tray icon.
 
 # Summary
 - [Configuration](#Configuration)
