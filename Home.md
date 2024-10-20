@@ -10,7 +10,7 @@ Welcome to the WasIstLos wiki!
 # Configuration
 
 ## Settings
-The default settings config file can be located at `$HOME/.config/whatsapp-for-linux/settings.conf`. It is used to remember application preferences and advised **not** to modify manually unless you are certain. A key is not saved into the file unless you explicitly change it via the app and a default value in code is used for it instead.
+The default settings config file can be located at `$HOME/.config/wasistlos/settings.conf`. It is used to remember application preferences and advised **not** to modify manually unless you are certain. A key is not saved into the file unless you explicitly change it via the app and a default value in code is used for it instead.
 
 Here are the available options in the settings config file:
 ```ini
@@ -32,23 +32,23 @@ prefer-dark-theme=true
 ```
 
 ## Custom CSS
-It's possible to inject a custom CSS to the WebView by adding your file as `$HOME/.config/whatsapp-for-linux/web.css`
+It's possible to inject a custom CSS to the WebView by adding your file as `$HOME/.config/wasistlos/web.css`
 
 # FAQ
 ## Why does the linked device show up as Safari (Mac OS) on my phone?
 WebKit is developed by Apple and it's used as a backend for Safari. We are yet unable to trick the WhatsApp server by setting a different user agent.
 
 ## Why can't I paste images from the clipboard?
-This is a known issue with webkit as mentioned [here](https://bugs.webkit.org/show_bug.cgi?id=218519). You can use a patched version of webkit to resolve this i.e. [webkit2gtk-imgpaste](https://aur.archlinux.org/packages/webkit2gtk-imgpaste) for Arch Linux. See our related [issue](https://github.com/eneshecan/whatsapp-for-linux/issues/79).
+This is a known issue with webkit as mentioned [here](https://bugs.webkit.org/show_bug.cgi?id=218519). You can use a patched version of webkit to resolve this i.e. [webkit2gtk-imgpaste](https://aur.archlinux.org/packages/webkit2gtk-imgpaste) for Arch Linux. See our related [issue](https://github.com/eneshecan/WasIstLos/issues/79).
 
 ## Why does the application fail to start by giving some unsupported locale error?
-This is most probably due to a configuration error on your system which can be resolved by regenerating your locales. See the related [issue](https://github.com/eneshecan/whatsapp-for-linux/issues/154).
+This is most probably due to a configuration error on your system which can be resolved by regenerating your locales. See the related [issue](https://github.com/eneshecan/WasIstLos/issues/154).
 
 ## Why does the tray icon not show up or just show three dots?
-There are some inconsistencies across DEs about this since it is a pretty old standard and the communities are trying to get rid of it slowly. See the related [issue](https://github.com/eneshecan/whatsapp-for-linux/issues/98).
+There are some inconsistencies across DEs about this since it is a pretty old standard and the communities are trying to get rid of it slowly. See the related [issue](https://github.com/eneshecan/WasIstLos/issues/98).
 
 ## Why does the application freeze, stutter, or not respond?
-This is probably an upstream issue on WebKit or WhatsApp web since the latter doesn't support the former very well. We are not planning to switch to a different web engine anytime soon. It's advised to set the Hardware Acceleration policy to `Never` if you experience those issues. See the related [issue](https://github.com/eneshecan/whatsapp-for-linux/issues/181).
+This is probably an upstream issue on WebKit or WhatsApp web since the latter doesn't support the former very well. We are not planning to switch to a different web engine anytime soon. It's advised to set the Hardware Acceleration policy to `Never` if you experience those issues. See the related [issue](https://github.com/eneshecan/WasIstLos/issues/181).
 
 ## Why doesn't the application remember my settings?
 It probably crashes on exit since that is the time frame we save the config file. You can use `coredumpctl` and then `coredumpctl info <pid>` to get the dump to attach your issue report.
@@ -58,7 +58,7 @@ We are really happy you're reading this because we need volunteers to help with 
 
 ## Code
 
-You can contribute by opening issues, and resolving any issue, especially [good first issues](https://github.com/eneshecan/whatsapp-for-linux/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22),
+You can contribute by opening issues, and resolving any issue, especially [good first issues](https://github.com/eneshecan/WasIstLos/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22),
 improving documentation, adding translations in your language etc.
 
 ### Translations
@@ -68,28 +68,28 @@ Otherwise, you can follow the instructions below to make that happen manually.
 
 #### Adding your translation
 * Add `<langcode>` to `po/LINGUAS`.
-* Copy `po/whatsapp-for-linux.pot` file to `po/<langcode>.po`, modify the related fields, and fill in your translations.
-* Add related translations to `resource/desktop/com.github.eneshecan.WhatsAppForLinux.desktop.in` file as well.
+* Copy `po/wasistlos.pot` file to `po/<langcode>.po`, modify the related fields, and fill in your translations.
+* Add related translations to `resource/desktop/com.github.xeco23.WasIstLos.desktop.in` file as well.
 
 #### Updating your translation
-Whenever the default translation file (`whatsapp-for-linux.pot`) is updated, run the following in `po` directory and translate newly added `msgid`s.
+Whenever the default translation file (`wasistlos.pot`) is updated, run the following in `po` directory and translate newly added `msgid`s.
 ```bash
-intltool-update --dist --gettext-package=whatsapp-for-linux --output-file=<langcode>.po <langcode>
+intltool-update --dist --gettext-package=wasistlos --output-file=<langcode>.po <langcode>
 ```
 
 #### Testing your translation
 Install the application to copy translation files into system folders and run;
 ```
-LANG=<langcode.encoding> ./whatsapp-for-linux
+LANG=<langcode.encoding> ./wasistlos
 ```
 If your system language is set to the desired one, you don't need to set the environment variable.
 
 ### Submitting changes
 
-Please send a [GitHub Pull Request to WhatsApp for Linux](https://github.com/eneshecan/whatsapp-for-linux/pull/new/master) with a clear list of what you've done.
+Please send a [GitHub Pull Request to WasIstLos](https://github.com/eneshecan/WasIstLos/pull/new/master) with a clear list of what you've done.
 Read more about [Pull Requests](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request).
 
 ## Donations
-Donations are accepted through [opencollective](https://opencollective.com/whatsapp-for-linux), [github sponsors](https://github.com/sponsors/eneshecan),
+Donations are accepted through [opencollective](https://opencollective.com/WasIstLos), [github sponsors](https://github.com/sponsors/eneshecan),
 [ko_fi](https://ko-fi.com/xeco19) and [paypal](https://www.paypal.com/paypalme/xeco19).
 Money collected via Open Collective is distributed to code contributors.
